@@ -1,10 +1,10 @@
 # ¡Hola! Soy Sergio Gutiérrez 👋
 
-### 🚀 Data Engineer & AI Developer | Microsoft Certified (DP-800) | Ex-Team Leader
+### 🚀 Data Engineer & AI Developer | Microsoft Certified (DP-750 · DP-800) | Ex-Team Leader
 
-Ingeniero de Datos y Desarrollador de Software con 7 años de experiencia liderando equipos en el sector bancario corporativo (*Mejor Team Leader 2025*). Uno esa visión de negocio financiero con el diseño de arquitecturas cloud, pipelines ETL e integración de IA.
+Tras 7 años en el sector bancario —los últimos liderando equipos de hasta 25 personas (*Mejor Team Leader 2025*)—, hoy aplico esa visión de negocio a diseñar pipelines ETL, arquitecturas Lakehouse en Azure y soluciones con IA.
 
-Actualmente curso el **Máster en Inteligencia Artificial y Data Engineering** en Tajamar Tech (delegado de clase) y cuento con la certificación **Microsoft Certified: SQL AI Developer Associate (DP-800)**.
+Certificado por Microsoft en **Azure Databricks (DP-750)** y **SQL AI (DP-800)** y miembro de **Microsoft Learn Student Ambassadors**, donde comparto guías de estudio y código en abierto.
 
 ---
 
